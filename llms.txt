@@ -1,0 +1,8 @@
+# 日本株の買い時・売り時メーター
+
+> 東証の注目銘柄について、RSI・高値からの下落率・25日移動平均線からの乖離をもとに買い時・売り時をパーセントで表示する機械的な計算ツール。平日17時30分ごろ終値で更新。投資助言ではなく、業績悪化で下がっている銘柄では指標の前提が崩れるため判定停止表示を行う。
+
+## 柱ページ
+- [トップ（メーター）](https://ruirui-kouno.github.io/stock-meter/)
+- [運営者情報・方法論](https://ruirui-kouno.github.io/stock-meter/about.html)
+- [Japan Earnings-Downgrade Flags (English)](https://ruirui-kouno.github.io/stock-meter/earnings-flags.html)
